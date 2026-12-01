@@ -6,6 +6,7 @@ class Suit(Enum):
     SPADES = "S"
     CLUBS = "C"
     DIAMONDS = "D"
+    JOKER = "J"
 
 class Rank(Enum):
     JOKER = 0
@@ -26,7 +27,7 @@ class Rank(Enum):
 @dataclass(frozen=True)
 class Card:
     rank : Rank
-    suit : Suit | None # suit is None for printed joker
+    suit : Suit 
     copy_no : int
 
     
